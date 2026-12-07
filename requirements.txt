@@ -1,6 +1,6 @@
 # Dependências de runtime — instaladas dentro da imagem Docker e no venv local.
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
 
 # Banco de dados
 sqlalchemy[asyncio]==2.1.9
@@ -10,12 +10,12 @@ alembic==1.20.1
 
 # Configuração e validação
 pydantic==2.14.4
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 email-validator==2.4.0
 
 # Segurança
 PyJWT[crypto]==2.15.1
-passlib[argon2,bcrypt]==1.9.5
+passlib[argon2,bcrypt]==1.9.6
 argon2-cffi==25.1.0
 
 # Multipart (OAuth2 password flow)
