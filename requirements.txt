@@ -1,5 +1,5 @@
 # Dependências de runtime — instaladas dentro da imagem Docker e no venv local.
-fastapi==0.168.3
+fastapi==0.168.4
 uvicorn[standard]==0.58.0
 
 # Banco de dados
@@ -19,7 +19,7 @@ passlib[argon2,bcrypt]==1.9.6
 argon2-cffi==25.1.0
 
 # Multipart (OAuth2 password flow)
-python-multipart==0.0.36
+python-multipart==0.0.37
 
 # Rate limit
 slowapi==0.1.10
